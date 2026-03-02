@@ -1,4 +1,5 @@
-import toast from 'react-hot-toast'
+import { Toaster } from "react-hot-toast"
+import toast from Toaster
 
 // Global error handler utility
 export const handleApiError = (error, defaultMessage = 'An error occurred') => {
